@@ -1,5 +1,13 @@
-<img width="3840" height="2160" alt="pixel-art-rainy-cafe-interior-desktop-wallpaper" src="https://github.com/user-attachments/assets/25d7d4c2-f032-4dd9-a850-e51b87a5225c" />
+<img width="3840" height="1080" alt="Github profile" src="https://github.com/user-attachments/assets/d5f314fe-9dc4-4d21-a6f1-b5239e9f6ee8" />
 
+---
+
+
+<img width="3840" height="200" alt="Welcome to my Profile!" src="https://github.com/user-attachments/assets/e00b4fd0-71e3-4804-817a-16906a131d17" />
+
+
+| Hii!! 👋 I am an undergrad student of ECE residing in India. I'm currently figuring out my way to the future self and shaping myself along this journey. When I'm not building, you'll find me exploring new creative hobbies, hunting some fun projects to build, creating new art pieces or enjoying to music. I'm always excited to work on projects that challenge me to grow and learn something new. | <img width="2000" height="2000" alt="Hedgehog-Photoroom" src="https://github.com/user-attachments/assets/71139829-659b-4ca3-ae98-57e3d82f1c06" /> |
+| --- | --- |
 
 <!--
 **prezzz-63/prezzz-63** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
